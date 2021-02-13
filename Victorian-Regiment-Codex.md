@@ -40,7 +40,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
   | CT | CC | F | E | W | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | --
-Infantry| 4 | 3 | 3 | 3 | 1 | 1 | 7 | 5+
+Hunter | 4 | 3 | 3 | 3 | 1 | 1 | 7 | 5+
 Sergent| 4 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
 Lieutenant| 4 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
 

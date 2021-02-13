@@ -14,3 +14,16 @@ https://1drv.ms/b/s!ArMi0Zu-C51C8QGu4NrtBQDeBIU-
 Infantry| 3 | 3 | 3 | 3 | 1 | 1 | 7 | 5+
 Sergent| 3 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
 Lieutenant| 3 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
+
+**Type of Infantry**
+* Lign Infantery
+
+**Specials Rules**
+* Obstinés
+* Formation de combats
+
+**Equipment**
+* Lasgun
+* Krak grenades
+* Frag Grenades
+* Laspistol and CCW (Sergent) 

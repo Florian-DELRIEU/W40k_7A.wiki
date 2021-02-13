@@ -26,4 +26,26 @@ Lieutenant| 3 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
 * Lasgun
 * Krak grenades
 * Frag Grenades
+* Laspistol and CCW (Sergent)
+
+### Hunters Platoon
+* 1-4 Lign Infantry Squad (9 Infantry and 1 Sergent) 
+
+  | CT | CC | F | E | W | A | Ld | Svg
+-- | -- | -- | -- | -- | -- | -- | -- | --
+Infantry| 4 | 3 | 3 | 3 | 1 | 1 | 7 | 5+
+Sergent| 4 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
+Lieutenant| 4 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
+
+**Type of Infantry**
+* Light Infantery
+
+**Specials Rules**
+* Obstinés
+* Formation de combats
+
+**Equipment**
+* Hunter Lasgun
+* Krak grenades
+* Frag Grenades
 * Laspistol and CCW (Sergent) 

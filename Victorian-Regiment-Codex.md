@@ -15,6 +15,11 @@ Infantry| 3 | 3 | 3 | 3 | 1 | 1 | 7 | 5+
 Sergent| 3 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
 Lieutenant| 3 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
 
+Weapons | Range | F | PA | Type
+-- | -- | -- | -- | --
+Lasgun | 24" | 3 | - | Tir Rapide
+Laspistol | 12" | 3 | - | Pistol
+
 **Type of Infantry**
 * Lign Infantery
 
@@ -37,8 +42,13 @@ Infantry| 4 | 3 | 3 | 3 | 1 | 1 | 7 | 5+
 Sergent| 4 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
 Lieutenant| 4 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
 
+Weapons | Range | F | PA | Type
+-- | -- | -- | -- | --
+Hunter Lasgun | 36" | 3 | 4 | Heavy 1
+Laspistol | 12" | 3 | - | Pistol
+
 **Type of Infantry**
-* Light Infantery
+* Light Infantry
 
 **Specials Rules**
 * Obstinés

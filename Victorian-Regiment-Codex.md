@@ -5,6 +5,10 @@ https://1drv.ms/b/s!ArMi0Zu-C51C8QGu4NrtBQDeBIU-
 # Profils
 ## Troops
 ### Lign Infantry
+* 0-1 Squad Command (1 Lieutenant and 19 Infantry) 
+* 1-4 Lign Infantry Squad (19 Infantry and 1 Sergent) 
+* 0-4 Heavy weapons squad 
+
   | CT | CC | F | E | W | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Infantry| 3 | 3 | 3 | 3 | 1 | 1 | 7 | 5+

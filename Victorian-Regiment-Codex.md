@@ -19,6 +19,8 @@ Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
 Lasgun | 24" | 3 | - | Tir Rapide
 Laspistol | 12" | 3 | - | Pistol
+Krak Grenades | 8" | 6 | 4 | Assaut 1
+Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
 **Type of Infantry**
 * Lign Infantery
@@ -46,6 +48,8 @@ Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
 Hunter Lasgun | 36" | 3 | 4 | Heavy 1
 Laspistol | 12" | 3 | - | Pistol
+Krak Grenades | 8" | 6 | 4 | Assaut 1
+Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
 **Type of Infantry**
 * Light Infantry

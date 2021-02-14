@@ -1,5 +1,5 @@
 # Introduction
-This page is a copy of the Codex on the Victorian Regiment of the Imperial Guard in the Warhammer 40K universe.
+The page is a copy of the Codex on the Victorian Regiment of the Imperial Guard in the Warhammer 40K universe.
 https://1drv.ms/b/s!ArMi0Zu-C51C8QGu4NrtBQDeBIU-
 
 # Profils
@@ -65,30 +65,22 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Laspistol and CCW (Sergent)
 
  ### Conscrits Platoon
-* 1-4 Lign Infantry Squad (19 Infantry and 1 Sergent)  
+* 1-4 Lign Infantry Squad (20 Infantry and 1 Commissars)  
 
   | CT | CC | F | E | W | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | --
-Infantry| 2 | 2 | 3 | 3 | 1 | 1 | 7 | 5+
-Sergent| 3 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
-Lieutenant| 3 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
+Infantry| 2 | 2 | 2 | 2 | 1 | 1 | 5 | 5+
+Commissars| 3 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
 
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
 Lasgun | 24" | 3 | - | Tir Rapide
 Laspistol | 12" | 3 | - | Pistol
-Krak Grenades | 8" | 6 | 4 | Assaut 1
-Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
-**Type of Infantry**
-* Lign Infantery
 
 **Specials Rules**
-* Obstinés
-* Formation de combats
+* 
 
 **Equipment**
 * Lasgun
-* Krak grenades
-* Frag Grenades
-* Laspistol and CCW (Sergent)
+* 

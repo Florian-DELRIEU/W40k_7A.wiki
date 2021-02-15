@@ -89,3 +89,37 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 **Equipment**
 * Lasgun
 * Frag Grenades
+
+## Elites
+### Grenadiers Platoon
+* 1 Squad Command (1 Lieutenant and 4 Grenadiers) 
+* 2-4 Lign Infantry Squad (19 Grenadiers and 1 Sergent)
+
+  | CT | CC | F | E | W | I | A | Ld | Svg
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Grenadiers| 4 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 4+
+Grenadier Sergent| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 4+
+Lieutenant| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 9 | 5+
+
+Weapons | Range | F | PA | Type
+-- | -- | -- | -- | --
+Hot-Shot Lasgun | 18" | 3 | 3 | Tir Rapide
+Hot-Shot Volley Lasgun | 24" | 4 | 3 | Salvo 2/4
+Hot-Shot Laspistol | 6" | 3 | 3 | Pistol
+Krak Grenades | 8" | 6 | 4 | Assaut 1
+Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
+
+**Type of Infantry**
+* Lign Infantry
+* Elite Infantry
+
+**Specials Rules**
+* Obstinés
+* Formation de combats
+
+**Equipment**
+* Hot-Shot lasgun
+* Hot-Shot laspistol
+* Hot-Shot volley lasgun
+* Krak grenades
+* Frag Grenades

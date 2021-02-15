@@ -5,7 +5,7 @@ https://1drv.ms/b/s!ArMi0Zu-C51C8QGu4NrtBQDeBIU-
 # Profils
 ## Troops
 ### Lign Infantry Platoon
-* 1 Squad Command (1 Lieutenant and 19 Infantry) 
+* 1 Squad Command (1 Lieutenant and 4 Infantry) 
 * 2-4 Lign Infantry Squad (19 Infantry and 1 Sergent) 
 * 0-4 Heavy weapons squad 
 
@@ -36,7 +36,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Laspistol and CCW (Sergent)
 
 ### Hunters Platoon
-* 1 Command Squad ( 1 Hunter Lieutenant and 9 Hunters )
+* 1 Command Squad ( 1 Hunter Lieutenant and 4 Hunters )
 * 1-6 Lign Infantry Squad (9 Hunter and 1 Hunter Sergent) 
 
   | CT | CC | F | E | W | I | A | Ld | Svg
@@ -65,23 +65,27 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Frag Grenades
 * Laspistol and CCW (Sergent and lieutenant)
 
- ### Conscrits Platoon
-* 1-4 Lign Infantry Squad (20 Infantry and 1 Commissars)  
+### Conscripts Platoon
+* 1 Squad Command (1 Lieutenant and 4 Infantry) 
+* 2-4 Lign Infantry Squad (20 Infantry) 
 
-  | CT | CC | F | E | W | A | Ld | Svg
+  | CT | CC | F | E | W | I | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Infantry| 2 | 2 | 2 | 2 | 1 | 3 | 1 | 5 | 5+
-Commissars| 3 | 3 | 3 | 3 | 1 | 3 | 2 | 7 | 5+
+Conscripts| 2 | 2 | 2 | 2 | 1 | 3 | 1 | 5 | 5+
+Lieutenant| 3 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 5+
 
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
 Lasgun | 24" | 3 | - | Tir Rapide
 Laspistol | 12" | 3 | - | Pistol
+Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
+**Type of Infantry**
+*
 
 **Specials Rules**
-* 
+*
 
 **Equipment**
 * Lasgun
-* 
+* Frag Grenades

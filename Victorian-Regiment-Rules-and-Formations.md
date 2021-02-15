@@ -1,5 +1,6 @@
 # Rules
 ## Formation
+***
 ### Line Formation
 * Leader must be in first line of the formation
 * The formation can fire in a 45deg arc forward him
@@ -15,6 +16,7 @@
 * The formation can't runnig, otherwise the formation is broken
 * When a squad or a platoon is in formation, all units of the formation can move 3 ps at the beggining of each phase to reform. (The leader can't move)
 * For **Line Infantry** and **Elite infantry**
+***
 ### Dispersed Formation 
 * All units in same squad must be Separated from 1 ps
 * The formation can run

@@ -28,6 +28,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 **Specials Rules**
 * Obstinés
 * Formation de combats
+* Ordres
 
 **Equipment**
 * Lasgun
@@ -58,6 +59,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 **Specials Rules**
 * Obstinés
 * Formation de combats
+* Ordres
 
 **Equipment**
 * Hunter Lasgun
@@ -81,24 +83,24 @@ Laspistol | 12" | 3 | - | Pistol
 Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
 **Type of Infantry**
-*
+* Infantry
 
 **Specials Rules**
-*
+* Ordres
 
 **Equipment**
 * Lasgun
 * Frag Grenades
 
 ## Elites
-### Grenadiers Platoon
-* 1 Squad Command (1 Lieutenant and 4 Grenadiers) 
-* 2-4 Lign Infantry Squad (19 Grenadiers and 1 Sergent)
+### Old Guards Platoon
+* 1 Squad Command (1 Lieutenant and 4 Old Guards) 
+* 2-4 Old Guards Squad (19 Old Guards and 1 Sergent)
 
   | CT | CC | F | E | W | I | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Grenadiers| 4 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 4+
-Grenadier Sergent| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 4+
+Old Guards| 4 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 4+
+Old Guards Sergent| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 4+
 Lieutenant| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 9 | 5+
 
 Weapons | Range | F | PA | Type
@@ -116,6 +118,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 **Specials Rules**
 * Obstinés
 * Formation de combats
+* Ordres
 
 **Equipment**
 * Hot-Shot lasgun

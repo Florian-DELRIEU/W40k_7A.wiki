@@ -35,7 +35,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Krak grenades
 * Frag Grenades
 * Laspistol and CCW (Sergent)
-
+***
 ### Hunters Platoon
 * 1 Command Squad ( 1 Hunter Lieutenant and 4 Hunters )
 * 1-6 Lign Infantry Squad (9 Hunter and 1 Hunter Sergent) 
@@ -66,7 +66,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Krak grenades
 * Frag Grenades
 * Laspistol and CCW (Sergent and lieutenant)
-
+***
 ### Conscripts Platoon
 * 1 Squad Command (1 Lieutenant and 4 Infantry) 
 * 2-4 Lign Infantry Squad (20 Infantry) 
@@ -91,7 +91,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 **Equipment**
 * Lasgun
 * Frag Grenades
-
+***
 ## Elites
 ### Old Guards Platoon
 * 1 Squad Command (1 Lieutenant and 4 Old Guards) 
@@ -126,3 +126,40 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Hot-Shot volley lasgun
 * Krak grenades
 * Frag Grenades
+
+# Specials Rules
+## Combat Formations
+***
+### Line Formation
+* Leader must be in first line of the formation
+* All units of the formation must be in base contact so as to form a rectangle.
+* The formation can't runnig, otherwise the formation is broken
+* When a squad or a platoon is in formation, all units of the formation can move 3 ps at the beggining of each phase to reform. (The leader can't move)
+* For **Line Infantry** and **Elite infantry**
+***
+### Square Formation
+* Leader must be in middle of the formation
+* All units of the formation must be in base contact so as to form a square.
+* The formation can't runnig, otherwise the formation is broken
+* When a squad or a platoon is in formation, all units of the formation can move 3 ps at the beggining of each phase to reform. (The leader can't move)
+* For **Line Infantry** and **Elite infantry**
+
+## Orders
+* **En joue ! Feu !** : All units can have _precision shots_
+  * Must be in **Line Formation** or in **Square Formation**
+* **Fire at will !** : The units can shoot on two targets
+  * Must be in **Line Formation** or in **Square Formation**
+* **First Rank, Fire ! Second Rank Fire !** : All lasguns fire add 1 shot
+  * Must be in **Line Formation** or in **Square Formation**
+* **Go !! For the emperor !** : The unit MUST shoot AND sprint in the same turn. The formation is broken 
+  * Must be in **Line Formation**
+* **Go !! Go !! Go !!** : The unit MUST sprint. Roll 3 dices and keep the Higher. The formation is broken 
+  * Must be in **Line Formation**
+* **Supress Fire !** : All weapons have _pinning_ special rule
+  * Must be in **Line Formation** or in **Square Formation**
+
+* **Kill Him !!** (_High Officers_ only) : All units have _armourbane_ and _monster hunter_ special rule
+  * Must be in **Line Formation** or in **Square Formation**
+* **Target Acquired !** (_High Officers_ only) : All weapons have _ignore covers_ special rule
+  * Must be in **Line Formation** or in **Square Formation**
+* **Get back in fight !** (_High Officers_ only) : Only for units in _retreat_ or _to ground !_. All effects cease immediatly and the unit can act normaly

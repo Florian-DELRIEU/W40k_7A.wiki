@@ -26,6 +26,7 @@
 
 ## Orders
 All the formation count as one unit in concern the Ld test for the order. The order affect all the formation
+***
 * **En joue ! Feu !** : All units can have _precision shots_
   * Must be in **Line Formation** or in **Square Formation**
 * **Fire at will !** : The units can shoot on two targets
@@ -38,9 +39,13 @@ All the formation count as one unit in concern the Ld test for the order. The or
   * Must be in **Line Formation**
 * **Supress Fire !** : All weapons have _pinning_ special rule
   * Must be in **Line Formation** or in **Square Formation**
-
+* **The guards die but not surrender** : All units in formations succes moral test 
+  * Only for *Elite infantry*
+  * Must be in **Line Formation** or in **Square Formation**
+***
 * **Kill Him !!** (_High Officers_ only) : All units have _armourbane_ and _monster hunter_ special rule
   * Must be in **Line Formation** or in **Square Formation**
 * **Target Acquired !** (_High Officers_ only) : All weapons have _ignore covers_ special rule
   * Must be in **Line Formation** or in **Square Formation**
 * **Get back in fight !** (_High Officers_ only) : Only for units in _retreat_ or _to ground !_. All effects cease immediatly and the unit can act normaly
+***

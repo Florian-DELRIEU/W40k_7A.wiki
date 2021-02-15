@@ -1,0 +1,1 @@
+Regroup all pages of the Victorian Regiment codex

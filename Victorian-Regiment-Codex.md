@@ -5,8 +5,8 @@ https://1drv.ms/b/s!ArMi0Zu-C51C8QGu4NrtBQDeBIU-
 # Profils
 ## Troops
 ### Lign Infantry Platoon
-* 0-1 Squad Command (1 Lieutenant and 19 Infantry) 
-* 1-4 Lign Infantry Squad (19 Infantry and 1 Sergent) 
+* 1 Squad Command (1 Lieutenant and 19 Infantry) 
+* 2-4 Lign Infantry Squad (19 Infantry and 1 Sergent) 
 * 0-4 Heavy weapons squad 
 
   | CT | CC | F | E | W | A | Ld | Svg
@@ -23,7 +23,7 @@ Krak Grenades | 8" | 6 | 4 | Assaut 1
 Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
 **Type of Infantry**
-* Lign Infantery
+* Lign Infantry
 
 **Specials Rules**
 * Obstinés
@@ -36,13 +36,14 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Laspistol and CCW (Sergent)
 
 ### Hunters Platoon
-* 1-4 Lign Infantry Squad (9 Infantry and 1 Sergent) 
+* 1 Command Squad ( 1 Hunter Lieutenant and 9 Hunters )
+* 1-6 Lign Infantry Squad (9 Hunter and 1 Hunter Sergent) 
 
   | CT | CC | F | E | W | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Hunter | 4 | 3 | 3 | 3 | 1 | 1 | 7 | 5+
-Sergent| 4 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
-Lieutenant| 4 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
+Hunter Sergent| 4 | 3 | 3 | 3 | 2 | 1 | 7 | 5+
+Hunter Lieutenant| 4 | 3 | 3 | 3 | 2 | 1 | 8 | 5+
 
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
@@ -62,7 +63,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Hunter Lasgun
 * Krak grenades
 * Frag Grenades
-* Laspistol and CCW (Sergent)
+* Laspistol and CCW (Sergent and lieutenant)
 
  ### Conscrits Platoon
 * 1-4 Lign Infantry Squad (20 Infantry and 1 Commissars)  

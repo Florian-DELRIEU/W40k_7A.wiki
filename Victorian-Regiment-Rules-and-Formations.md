@@ -2,6 +2,7 @@
 ## Formation
 ### Line Formation
 * Leader must be in first line of the formation
+* The formation can fire in a 45deg arc forward him
 * All units of the formation must be in base contact so as to form a rectangle.
 * The formation can't runnig, otherwise the formation is broken
 * When a squad or a platoon is in formation, all units of the formation can move 3 ps at the beggining of each phase to reform. (The leader can't move)
@@ -9,10 +10,17 @@
 ***
 ### Square Formation
 * Leader must be in middle of the formation
+* All units in the formation can fire in a 45deg arc forward him
 * All units of the formation must be in base contact so as to form a square.
 * The formation can't runnig, otherwise the formation is broken
 * When a squad or a platoon is in formation, all units of the formation can move 3 ps at the beggining of each phase to reform. (The leader can't move)
 * For **Line Infantry** and **Elite infantry**
+### Dispersed Formation 
+* All units in same squad must be Separated from 1 ps
+* The formation can run
+* The formation can fire all around (360deg)
+* When a squad or a platoon is in formation, all units of the formation can move 3 ps at the beggining of each phase to reform. (The leader can't move)
+* For **Light Infantry**
 
 ## Orders
 All the formation count as one unit in concern the Ld test for the order. The order affect all the formation

@@ -10,10 +10,10 @@ https://1drv.ms/b/s!ArMi0Zu-C51C8QGu4NrtBQDeBIU-
 * 0-4 Heavy weapons squad 
 
   | CT | CC | F | E | W | I | A | Ld | Svg
--- | -- | -- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Infantry| 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 5+
-Sergent| 3 | 3 | 3 | 3 | 2 | 3 | 1 | 7 | 5+
-Lieutenant| 3 | 3 | 3 | 3 | 2 | 3 | 1 | 8 | 5+
+Sergent| 3 | 3 | 3 | 3 | 1 | 3 | 2 | 7 | 5+
+Lieutenant| 3 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 5+
 
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
@@ -40,10 +40,10 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * 1-6 Lign Infantry Squad (9 Hunter and 1 Hunter Sergent) 
 
   | CT | CC | F | E | W | I | A | Ld | Svg
--- | -- | -- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Hunter | 4 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 5+
-Hunter Sergent| 4 | 3 | 3 | 3 | 2 | 3 | 1 | 7 | 5+
-Hunter Lieutenant| 4 | 3 | 3 | 3 | 2 | 3 | 1 | 8 | 5+
+Hunter Sergent| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 7 | 5+
+Hunter Lieutenant| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 5+
 
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
@@ -69,9 +69,9 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * 1-4 Lign Infantry Squad (20 Infantry and 1 Commissars)  
 
   | CT | CC | F | E | W | A | Ld | Svg
--- | -- | -- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Infantry| 2 | 2 | 2 | 2 | 1 | 3 | 1 | 5 | 5+
-Commissars| 3 | 3 | 3 | 3 | 2 | 3 | 1 | 7 | 5+
+Commissars| 3 | 3 | 3 | 3 | 1 | 3 | 2 | 7 | 5+
 
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --

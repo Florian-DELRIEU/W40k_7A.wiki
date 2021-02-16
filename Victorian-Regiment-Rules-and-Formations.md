@@ -39,9 +39,12 @@ All the formation count as one unit in concern the Ld test for the order. The or
   * Must be in **Line Formation**
 * **Supress Fire !** : All weapons have _pinning_ special rule
   * Must be in **Line Formation** or in **Square Formation**
-* **The guards die but not surrender** : All units in formations succes moral test 
+* **The guards die but not surrender !** : All units in formations succes moral test 
   * Only for *Elite infantry*
   * Must be in **Line Formation** or in **Square Formation**
+* **Fire and Advance !** : The formation must move 3" after they shot in the shooting phase. The must advance in the direction of their firing arc (45deg forward)
+  * Only for *Elite infantry*
+  * Must be in **Line Formation**
 ***
 * **Kill Him !!** (_High Officers_ only) : All units have _armourbane_ and _monster hunter_ special rule
   * Must be in **Line Formation** or in **Square Formation**

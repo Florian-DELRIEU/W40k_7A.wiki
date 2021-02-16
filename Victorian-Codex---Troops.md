@@ -38,7 +38,7 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
   | CT | CC | F | E | W | I | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Grenadiers | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 4+
+Grenadiers | 4 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 4+
 Grenadiers Sergent| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 7 | 4+
 Grenadiers Lieutenant| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 4+
 

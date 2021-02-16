@@ -1,8 +1,8 @@
 # Profils
 ## Elites
 ### Old Guards Platoon
-* 1 Squad Command (1 Lieutenant and 4 Old Guards) 
-* 2-4 Old Guards Squad (19 Old Guards and 1 Sergent)
+* 0-1 Squad Command (1 Lieutenant and 4 Old Guards) 
+* 1-4 Old Guards Squad (19 Old Guards and 1 Sergent)
 
   | CT | CC | F | E | W | I | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -13,7 +13,6 @@ Lieutenant| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 9 | 5+
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --
 Hot-Shot Lasgun | 18" | 3 | 3 | Tir Rapide
-Hot-Shot Volley Lasgun | 24" | 4 | 3 | Salvo 2/4
 Hot-Shot Laspistol | 6" | 3 | 3 | Pistol
 Krak Grenades | 8" | 6 | 4 | Assaut 1
 Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
@@ -30,7 +29,6 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 **Equipment**
 * Hot-Shot lasgun
 * Hot-Shot laspistol
-* Hot-Shot volley lasgun
 * Krak grenades
 * Frag Grenades
 

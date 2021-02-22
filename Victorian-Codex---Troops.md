@@ -71,9 +71,9 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 
   | CT | CC | F | E | W | I | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Hunter | 4 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 5+
-Hunter Sergent| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 7 | 5+
-Hunter Lieutenant| 4 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 5+
+Hunter | 3 | 3 | 3 | 3 | 1 | 3 | 1 | 7 | 5+
+Hunter Sergent| 3 | 3 | 3 | 3 | 1 | 3 | 2 | 7 | 5+
+Hunter Lieutenant| 3 | 3 | 3 | 3 | 1 | 3 | 2 | 8 | 5+
 
 Weapons | Range | F | PA | Type
 -- | -- | -- | -- | --

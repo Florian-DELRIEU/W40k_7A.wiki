@@ -27,7 +27,7 @@
 ## Orders
 All the formation count as one unit in concern the Ld test for the order. The order affect all the formation
 ***
-* **En joue ! Feu !** : All units can have _precision shots_
+* **Take Aim ! Fire !!** : All units can have _precision shots_
   * Must be in **Line Formation** or in **Square Formation**
 * **Fire at will !** : The units can shoot on two targets
   * Must be in **Line Formation** or in **Square Formation**

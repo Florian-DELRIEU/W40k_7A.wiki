@@ -2,7 +2,7 @@
 ## Fast Attack
 ### Cavalry Platoon
 * 1 Squad Command (1 Lieutenant and 4 Cavalry) 
-* 2-4 Cavalry Squad (9 Infantry and 1 Sergent) 
+* 2-6 Cavalry Squad (9 Infantry and 1 Sergent) 
 
   | CT | CC | F | E | W | I | A | Ld | Svg
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -15,6 +15,7 @@ Weapons | Range | F | PA | Type
 Laspistol | 12" | 3 | - | Pistol
 Krak Grenades | 8" | 6 | 4 | Assaut 1
 Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
+Melta Bomb | 8" | 8 | 1 | Assaut 1, Armourbane, Unwiedly
 
 **Type of Infantry**
 * Cavalry
@@ -28,4 +29,4 @@ Frag Grenades | 8" | 3 | - | Assaut 1, Blast 3"
 * Krak grenades
 * Frag Grenades
 * Laspistol and CCW
-* Demolition Charge (Sergent)
+* Melta Bomb (Sergent & Lieutenant)
